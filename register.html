@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="http://localhost:3000/register" method="post">
+      <label for="fullname"> full name:</label>
+      <input type="text" id="fullname" name="fullname" required />
+      <br />
+      <label for="email">email:</label>
+      <input type="email" id="email" name="email" required />
+      <br />
+      <label for="age">age:</label>
+      <input type="number" id="age" name="age" required />
+      <br />
+      <p>
+        gender:
+        <label for="male"> male:</label>
+        <input type="radio" name="male" id="male" />
+        <label for="female">female:</label>
+        <input type="radio" id="female" name="female" />
+      </p>
+      <label for="preferredCourse" preferred Course></label>
+      <input
+        type="select"
+        name="preferredCourse"
+        id="preferredCourse"
+        required
+      />
+      <br />
+      <label for="confirm">confirm:</label>
+      <input type="checkbox" id="confirm" name="confirm" required />
+      <input type="submit" value="send" />
+      <br />
+    </form>
+  </body>
+</html>
